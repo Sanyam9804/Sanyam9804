@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280" role="img">
+<defs>
+<linearGradient id="brand" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00ffa3"/><stop offset=".5" stop-color="#38bdf8"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0e1a"/><stop offset="1" stop-color="#111c36"/></linearGradient>
+<filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="55"/></filter>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<clipPath id="fc"><rect width="1000" height="280" rx="24"/></clipPath>
+</defs>
+
+<rect width="1000" height="280" rx="24" fill="url(#bg)"/><rect x=".5" y=".5" width="999" height="279" rx="24" fill="none" stroke="#22304d"/>
+<g clip-path="url(#fc)"><path fill="#00ffa3" fill-opacity="0.18"><animate attributeName="d" dur="7s" repeatCount="indefinite" values="M0 210 Q250 188 500 210 T1000 210 V280 H0Z;M0 210 Q250 232 500 210 T1000 210 V280 H0Z;M0 210 Q250 188 500 210 T1000 210 V280 H0Z"/></path><path fill="#38bdf8" fill-opacity="0.2"><animate attributeName="d" dur="9s" repeatCount="indefinite" values="M0 230 Q250 204 500 230 T1000 230 V280 H0Z;M0 230 Q250 256 500 230 T1000 230 V280 H0Z;M0 230 Q250 204 500 230 T1000 230 V280 H0Z"/></path><path fill="#a78bfa" fill-opacity="0.25"><animate attributeName="d" dur="11s" repeatCount="indefinite" values="M0 250 Q250 232 500 250 T1000 250 V280 H0Z;M0 250 Q250 268 500 250 T1000 250 V280 H0Z;M0 250 Q250 232 500 250 T1000 250 V280 H0Z"/></path></g>
+<text x="500.0" y="80" text-anchor="middle" font-family="Inter,'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" font-size="40" font-weight="800" fill="url(#brand)">Let's build something reliable.</text>
+<text x="500.0" y="118" text-anchor="middle" font-family="Inter,'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" font-size="18" fill="#8b9bb8">Hiring for a Python backend role, or need an API built? I reply fast.</text>
+<g transform="translate(350.0,146)"><rect width="300" height="50" rx="25" fill="#00ffa3"><animate attributeName="fill-opacity" values="1;.82;1" dur="2.4s" repeatCount="indefinite"/></rect>
+<text x="150" y="32" text-anchor="middle" font-family="Inter,'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" font-size="18" font-weight="800" fill="#06121a">✉  samwork182004@gmail.com</text></g>
+</svg>

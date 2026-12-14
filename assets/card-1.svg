@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="200" viewBox="0 0 1000 200" role="img">
+<defs>
+<linearGradient id="brand" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00ffa3"/><stop offset=".5" stop-color="#38bdf8"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0e1a"/><stop offset="1" stop-color="#111c36"/></linearGradient>
+<filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="55"/></filter>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+
+</defs>
+
+<defs><linearGradient id="cg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00ffa3"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+<clipPath id="cc"><rect width="1000" height="200" rx="20"/></clipPath></defs>
+<rect width="1000" height="200" rx="20" fill="#0f1626"/>
+<g clip-path="url(#cc)"><rect x="-200" y="-20" width="120" height="260" fill="#ffffff" opacity=".05" transform="skewX(-20)"><animate attributeName="x" values="-300;1300" dur="6s" repeatCount="indefinite"/></rect></g>
+<rect x="1" y="1" width="998" height="198" rx="20" fill="none" stroke="url(#cg)" stroke-opacity=".6" stroke-width="1.5"/>
+<text x="34" y="118" font-family="Inter,'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" font-size="84" font-weight="800" fill="url(#cg)" opacity=".9">01</text>
+<text x="150" y="58" font-family="Inter,'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" font-size="28" font-weight="700" fill="#e6edf7">Smart Expense Tracker API</text>
+<text x="150" y="92" font-family="Inter,'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" font-size="16" fill="#8b9bb8">Multi-user FastAPI service with JWT auth, per-user data isolation,</text>
+<text x="150" y="116" font-family="Inter,'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" font-size="16" fill="#8b9bb8">analytics and spend forecasting. Dockerised, with Postman tests.</text>
+<rect x="150" y="146" width="88" height="30" rx="15" fill="#00ffa3" fill-opacity=".12" stroke="#00ffa3" stroke-opacity=".45"/><text x="164" y="166" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#00ffa3">FastAPI</text><rect x="248.2" y="146" width="54" height="30" rx="15" fill="#00ffa3" fill-opacity=".12" stroke="#00ffa3" stroke-opacity=".45"/><text x="262.2" y="166" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#00ffa3">JWT</text><rect x="312.0" y="146" width="114" height="30" rx="15" fill="#00ffa3" fill-opacity=".12" stroke="#00ffa3" stroke-opacity=".45"/><text x="326.0" y="166" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#00ffa3">SQLAlchemy</text><rect x="436.0" y="146" width="80" height="30" rx="15" fill="#00ffa3" fill-opacity=".12" stroke="#00ffa3" stroke-opacity=".45"/><text x="450.0" y="166" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#00ffa3">Docker</text><rect x="525.6" y="146" width="88" height="30" rx="15" fill="#00ffa3" fill-opacity=".12" stroke="#00ffa3" stroke-opacity=".45"/><text x="539.6" y="166" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#00ffa3">Postman</text>
+<rect x="700" y="30" width="262" height="34" rx="10" fill="#070a14" stroke="#22304d"/>
+<text x="714" y="52" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13.5" fill="#00ffa3">POST /auth/login → 200</text>
+</svg>
