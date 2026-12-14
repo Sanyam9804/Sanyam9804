@@ -1,135 +1,116 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0b0f19,50:12203a,100:1b3a5c&height=230&section=header&text=%24%20curl%20sanyam.dev%2Fapi&fontSize=54&fontColor=00FFA3&fontAlignY=42&desc=Python%20Backend%20Developer%20%C2%B7%20APIs%20that%20ship%2C%20scale%20and%20stay%20up&descSize=20&descColor=9fb4d0&descAlignY=66" alt="Sanyam Kothari - Python Backend Developer"/>
+# Sanyam Kothari
 
-<a href="https://github.com/Sanyam9804"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=800&color=00FFA3&center=true&vCenter=true&width=760&height=45&lines=HTTP%2F1.1+200+OK;Building+REST+APIs+with+FastAPI+%26+Django;Containerised+with+Docker+%E2%80%A2+Deployed+on+AWS;Tested+in+Postman+%E2%80%A2+Shipped+via+CI%2FCD" alt="typing"/></a>
+### Python backend developer who builds APIs that are tested, containerised and ready to deploy.
+
+FastAPI · Django · Flask · PostgreSQL · AWS · Docker · CI/CD · Postman
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sanyam-kothari-7207b8341/)
-[![Email](https://img.shields.io/badge/Email-Say%20Hi-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:samwork182004@gmail.com)
-![Status](https://img.shields.io/badge/status-open%20to%20backend%20roles-00FFA3?style=for-the-badge&labelColor=0b0f19)
+[**✉️ Email me**](mailto:samwork182004@gmail.com) &nbsp;·&nbsp; [**💼 LinkedIn**](https://www.linkedin.com/in/sanyam-kothari-7207b8341/) &nbsp;·&nbsp; [**📂 Projects**](#selected-work)
+
+<sub>Jaipur, India · B.Tech CSE '27 · Open to backend internships and entry-level roles</sub>
 
 </div>
 
 <br/>
 
-## `GET /sanyam`
+## At a glance
 
-```http
-HTTP/1.1 200 OK
-Content-Type: application/json
-X-Powered-By: Python
-```
-
-```json
-{
-  "name": "Sanyam Kothari",
-  "role": "Python Backend Developer",
-  "location": "Jaipur, India",
-  "education": "B.Tech CSE, Poornima Institute of Engineering & Technology (2027)",
-  "builds": ["REST APIs", "auth & role-based access", "background jobs", "deployable services"],
-  "stack": ["Python", "FastAPI", "Django", "Flask", "PostgreSQL", "AWS", "Docker", "CI/CD"],
-  "tools": ["Postman", "Git", "GitHub Actions", "pytest"],
-  "internships": 3,
-  "motto": "If it isn't tested, containerised and documented, it isn't done.",
-  "available": true
-}
-```
+| | |
+|---|---|
+| **Focus** | REST APIs, authentication, relational data models, deployment |
+| **Languages** | Python (primary), SQL, JavaScript, Java |
+| **Ship with** | Docker, GitHub Actions, AWS, Postman, pytest |
+| **Experience** | 3 internships (Python, data, geospatial R&D) |
 
 <br/>
 
-## `GET /pipeline`
+## Selected work
 
-How I take a service from idea to production:
+Each project below links to code, and where it applies, to a Postman collection or deploy guide.
 
-```mermaid
-flowchart LR
-    A[Design API<br/>OpenAPI / FastAPI] --> B[Build<br/>Python + DB]
-    B --> C[Test<br/>pytest + Postman]
-    C --> D[Containerise<br/>Docker]
-    D --> E[CI/CD<br/>GitHub Actions]
-    E --> F[Deploy<br/>AWS]
-    F -.feedback.-> A
-    style A fill:#12203a,stroke:#00FFA3,color:#fff
-    style B fill:#12203a,stroke:#00FFA3,color:#fff
-    style C fill:#12203a,stroke:#00FFA3,color:#fff
-    style D fill:#12203a,stroke:#00FFA3,color:#fff
-    style E fill:#12203a,stroke:#00FFA3,color:#fff
-    style F fill:#12203a,stroke:#00FFA3,color:#fff
-```
+### 1. Smart Expense Tracker API
+**Problem:** people need a secure, multi-user way to log spending and see trends.
+**Built:** a FastAPI service with JWT authentication, per-user data isolation, expense CRUD, analytics endpoints and spend forecasting.
+**Shipped with:** Docker Compose, a Postman collection with assertions, and an AWS deployment guide.
+
+`FastAPI` `SQLAlchemy` `JWT` `Docker` `Postman`
+
+[Code](https://github.com/Sanyam9804/smart-expense-tracker) · [Postman collection](https://github.com/Sanyam9804/smart-expense-tracker/tree/main/postman) · [AWS guide](https://github.com/Sanyam9804/smart-expense-tracker/blob/main/docs/DEPLOY_AWS.md)
+
+### 2. Django Student Management System
+**Problem:** schools juggle students, teachers and notices across spreadsheets.
+**Built:** a role-based Django application with student and teacher CRUD, email notifications and pagination, developed with an Agile workflow.
+**Shipped with:** environment-based config and AWS deployment support.
+
+`Django` `Role-based access` `AWS`
+
+[Code](https://github.com/Sanyam9804/django-student-management-system)
+
+### 3. Smart Traffic Management
+**Problem:** fixed-timer signals ignore real congestion.
+**Built:** a Flask service that simulates traffic, detects congestion, adjusts signal timing dynamically and shows it on a live dashboard.
+**Shipped with:** automated tests running in CI.
+
+`Flask` `SQLite` `GitHub Actions`
+
+[Code](https://github.com/Sanyam9804/smart-traffic-management-system)
+
+<details>
+<summary><b>More projects</b></summary>
 
 <br/>
 
-## `GET /projects`
+- [**CUbeXO Bank API**](https://github.com/Sanyam9804/CUbeXO-REST-API-ASSIGNMENT): FastAPI account service with validation, proper `400`/`404` errors and a Postman collection.
+- [**MandelStore AI**](https://github.com/Sanyam9804/MandelStore-AI): customer-support backend with tool chaining and order tracking; tests and CI.
+- [**CardioRisk AI**](https://github.com/Sanyam9804/cardiorisk-ai): a prediction model served through FastAPI, with Docker and tests. [Live demo](https://huggingface.co/spaces/samjain18/cardiorisk-ai).
+- [**Agentic AI Chatbot**](https://github.com/Sanyam9804/agentic-ai-chatbot): small multi-turn agent with tool routing.
 
-| Method | Endpoint | What it does | Stack |
-|:---:|---|---|---|
-| ![GET](https://img.shields.io/badge/GET-61affe?style=flat-square) | [`/django-student-management-system`](https://github.com/Sanyam9804/django-student-management-system) | Role-based student/teacher CRUD, email notifications, pagination, **AWS deployment support** | `Django` `AWS` |
-| ![POST](https://img.shields.io/badge/POST-49cc90?style=flat-square) | [`/smart-expense-tracker`](https://github.com/Sanyam9804/smart-expense-tracker) | Multi-tenant expense API with **JWT auth**, analytics and forecasting, Docker Compose and Vercel config | `FastAPI` `SQLAlchemy` `Docker` |
-| ![GET](https://img.shields.io/badge/GET-61affe?style=flat-square) | [`/smart-traffic-management-system`](https://github.com/Sanyam9804/smart-traffic-management-system) | Real-time traffic simulation, congestion detection, signal optimisation, live dashboard, **CI** | `Flask` `SQLite` `CI` |
-| ![PUT](https://img.shields.io/badge/PUT-fca130?style=flat-square) | [`/CUbeXO-REST-API-ASSIGNMENT`](https://github.com/Sanyam9804/CUbeXO-REST-API-ASSIGNMENT) | Bank account management REST API | `FastAPI` `SQLite` |
-| ![POST](https://img.shields.io/badge/POST-49cc90?style=flat-square) | [`/MandelStore-AI`](https://github.com/Sanyam9804/MandelStore-AI) | Customer-support backend with tool chaining, order tracking, design doc, tests and **CI** | `Python` `Gemini` `CI` |
-| ![POST](https://img.shields.io/badge/POST-49cc90?style=flat-square) | [`/cardiorisk-ai`](https://github.com/Sanyam9804/cardiorisk-ai) · [demo](https://huggingface.co/spaces/samjain18/cardiorisk-ai) | Prediction service behind a FastAPI layer, Dockerised, with a test suite | `FastAPI` `Docker` `pytest` |
+</details>
+
+<br/>
+
+## How I build
+
+1. **Design the contract first.** Clear endpoints, request and response shapes, honest status codes.
+2. **Test the unhappy paths.** Postman collections and pytest cover errors, not only success.
+3. **Containerise early.** If it runs in Docker on my machine, it runs the same on a server.
+4. **Automate the boring part.** CI runs the tests on every push.
+5. **Keep secrets out of code.** Configuration comes from the environment.
+
+<br/>
+
+## Toolbox
 
 <div align="center">
 
-<a href="https://github.com/Sanyam9804/django-student-management-system"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Sanyam9804&repo=django-student-management-system&theme=tokyonight&hide_border=true" alt="Django SMS"/></a>
-<a href="https://github.com/Sanyam9804/smart-expense-tracker"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Sanyam9804&repo=smart-expense-tracker&theme=tokyonight&hide_border=true" alt="Expense Tracker"/></a>
+<img src="https://skillicons.dev/icons?i=python,fastapi,django,flask,postgres,mysql,mongodb&perline=7" alt="Python, FastAPI, Django, Flask, PostgreSQL, MySQL, MongoDB"/>
+<br/>
+<img src="https://skillicons.dev/icons?i=aws,docker,githubactions,git,linux,postman&perline=6" alt="AWS, Docker, GitHub Actions, Git, Linux, Postman"/>
 
 </div>
 
 <br/>
 
-## `GET /stack`
+## Experience
+
+| When | Role | Focus |
+|---|---|---|
+| Internship | **Python Developer Intern**, Upflair Pvt. Ltd. | Python automation scripts and desktop GUI applications |
+| Internship | **R&D Intern**, STPI Jaipur (MeitY) | Data-processing pipelines on OpenStreetMap geospatial data |
+| Internship | **Data Science Intern**, Arixi Solutions | Data preprocessing, EDA and feature engineering |
+
+<br/>
+
+## Let's talk
+
+If you're hiring for a backend role, or have an API that needs building, the quickest way to reach me is email.
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,fastapi,django,flask,postgres,mysql,mongodb,sqlite&perline=8" alt="backend and databases"/>
-<br/>
-<img src="https://skillicons.dev/icons?i=aws,docker,githubactions,git,github,linux,postman,vscode&perline=8" alt="cloud and devops"/>
-
-`REST` · `JWT` · `SQLAlchemy` · `pytest` · `OpenAPI / Swagger` · `Nginx` · `Gunicorn`
-
-</div>
-
-<br/>
-
-## `GET /experience`
-
-| Status | Role | Where | Scope |
-|:---:|---|---|---|
-| `200` | Python Developer Intern | **Upflair Pvt. Ltd.** | Python automation scripts and desktop GUI applications |
-| `200` | R&D Intern | **STPI Jaipur (MeitY)** | Python data-processing pipelines over OpenStreetMap geospatial data |
-| `200` | Data Science Intern | **Arixi Solutions** | Data preprocessing, EDA and feature engineering in Python |
-
-<br/>
-
-## `GET /stats`
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Sanyam9804&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sanyam9804&layout=compact&theme=tokyonight&hide_border=true" alt="languages"/>
-
-</div>
-
-<br/>
-
-## `POST /contact`
-
-```http
-POST /hire-me HTTP/1.1
-Content-Type: application/json
-
-{ "role": "Python Backend Developer / Intern", "from": "you", "message": "Let's build something." }
-```
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sanyam-kothari-7207b8341/)
-[![Email](https://img.shields.io/badge/Email-201%20Created-00FFA3?style=for-the-badge&logo=gmail&logoColor=0b0f19)](mailto:samwork182004@gmail.com)
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:1b3a5c,50:12203a,100:0b0f19&height=90&section=footer&text=%C2%A9%20200%20OK&fontSize=18&fontColor=9fb4d0" alt=""/>
+[![Email](https://img.shields.io/badge/Email-samwork182004%40gmail.com-1f6feb?style=for-the-badge&logo=gmail&logoColor=white)](mailto:samwork182004@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Sanyam%20Kothari-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sanyam-kothari-7207b8341/)
 
 </div>
