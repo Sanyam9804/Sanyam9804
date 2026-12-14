@@ -4,9 +4,9 @@
 
 <br/>
 
-<a href="mailto:samwork182004@gmail.com"><img src="https://img.shields.io/badge/Email_me-c6ff3d?style=for-the-badge&logo=gmail&logoColor=000000" alt="Email"/></a>
-<a href="https://www.linkedin.com/in/sanyam-kothari-7207b8341/"><img src="https://img.shields.io/badge/LinkedIn-ffffff?style=for-the-badge&logo=linkedin&logoColor=000000" alt="LinkedIn"/></a>
-<a href="#selected-work"><img src="https://img.shields.io/badge/See_my_work-8a8a8a?style=for-the-badge&logo=github&logoColor=000000" alt="Selected work"/></a>
+<a href="mailto:samwork182004@gmail.com"><img src="https://img.shields.io/badge/Email_me-4a86ff?style=for-the-badge&logo=gmail&logoColor=ffffff" alt="Email"/></a>
+<a href="https://www.linkedin.com/in/sanyam-kothari-7207b8341/"><img src="https://img.shields.io/badge/LinkedIn-ffffff?style=for-the-badge&logo=linkedin&logoColor=ffffff" alt="LinkedIn"/></a>
+<a href="#selected-work"><img src="https://img.shields.io/badge/See_my_work-8a8a8a?style=for-the-badge&logo=github&logoColor=ffffff" alt="Selected work"/></a>
 
 <br/><br/>
 
