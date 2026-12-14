@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280" role="img">
 <defs>
-<linearGradient id="brand" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffb84d"/><stop offset=".5" stop-color="#ff7a59"/><stop offset="1" stop-color="#e052a0"/></linearGradient>
-<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#130b15"/><stop offset="1" stop-color="#2a1530"/></linearGradient>
+<linearGradient id="brand" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c6ff3d"/><stop offset=".5" stop-color="#ffffff"/><stop offset="1" stop-color="#9a9a9a"/></linearGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#000000"/><stop offset="1" stop-color="#161616"/></linearGradient>
 <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="55"/></filter>
 <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 <clipPath id="fc"><rect width="1000" height="280" rx="24"/></clipPath>
 </defs>
 
-<rect width="1000" height="280" rx="24" fill="url(#bg)"/><rect x=".5" y=".5" width="999" height="279" rx="24" fill="none" stroke="#3b2640"/>
-<g clip-path="url(#fc)"><path fill="#ffb84d" fill-opacity="0.18"><animate attributeName="d" dur="7s" repeatCount="indefinite" values="M0 210 Q250 188 500 210 T1000 210 V280 H0Z;M0 210 Q250 232 500 210 T1000 210 V280 H0Z;M0 210 Q250 188 500 210 T1000 210 V280 H0Z"/></path><path fill="#ff7a59" fill-opacity="0.2"><animate attributeName="d" dur="9s" repeatCount="indefinite" values="M0 230 Q250 204 500 230 T1000 230 V280 H0Z;M0 230 Q250 256 500 230 T1000 230 V280 H0Z;M0 230 Q250 204 500 230 T1000 230 V280 H0Z"/></path><path fill="#e052a0" fill-opacity="0.25"><animate attributeName="d" dur="11s" repeatCount="indefinite" values="M0 250 Q250 232 500 250 T1000 250 V280 H0Z;M0 250 Q250 268 500 250 T1000 250 V280 H0Z;M0 250 Q250 232 500 250 T1000 250 V280 H0Z"/></path></g>
+<rect width="1000" height="280" rx="24" fill="url(#bg)"/><rect x=".5" y=".5" width="999" height="279" rx="24" fill="none" stroke="#2a2a2a"/>
+<g clip-path="url(#fc)"><path fill="#c6ff3d" fill-opacity="0.18"><animate attributeName="d" dur="7s" repeatCount="indefinite" values="M0 210 Q250 188 500 210 T1000 210 V280 H0Z;M0 210 Q250 232 500 210 T1000 210 V280 H0Z;M0 210 Q250 188 500 210 T1000 210 V280 H0Z"/></path><path fill="#ffffff" fill-opacity="0.2"><animate attributeName="d" dur="9s" repeatCount="indefinite" values="M0 230 Q250 204 500 230 T1000 230 V280 H0Z;M0 230 Q250 256 500 230 T1000 230 V280 H0Z;M0 230 Q250 204 500 230 T1000 230 V280 H0Z"/></path><path fill="#9a9a9a" fill-opacity="0.25"><animate attributeName="d" dur="11s" repeatCount="indefinite" values="M0 250 Q250 232 500 250 T1000 250 V280 H0Z;M0 250 Q250 268 500 250 T1000 250 V280 H0Z;M0 250 Q250 232 500 250 T1000 250 V280 H0Z"/></path></g>
 <text x="500.0" y="80" text-anchor="middle" font-family="Inter,'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" font-size="40" font-weight="800" fill="url(#brand)">Let's build something reliable.</text>
-<text x="500.0" y="118" text-anchor="middle" font-family="Inter,'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" font-size="18" fill="#b39aa8">Hiring for a Python backend role, or need an API built? I reply fast.</text>
-<g transform="translate(350.0,146)"><rect width="300" height="50" rx="25" fill="#ffb84d"><animate attributeName="fill-opacity" values="1;.82;1" dur="2.4s" repeatCount="indefinite"/></rect>
-<text x="150" y="32" text-anchor="middle" font-family="Inter,'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" font-size="18" font-weight="800" fill="#1a0f05">✉  samwork182004@gmail.com</text></g>
+<text x="500.0" y="118" text-anchor="middle" font-family="Inter,'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" font-size="18" fill="#8a8a8a">Hiring for a Python backend role, or need an API built? I reply fast.</text>
+<g transform="translate(350.0,146)"><rect width="300" height="50" rx="25" fill="#c6ff3d"><animate attributeName="fill-opacity" values="1;.82;1" dur="2.4s" repeatCount="indefinite"/></rect>
+<text x="150" y="32" text-anchor="middle" font-family="Inter,'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" font-size="18" font-weight="800" fill="#000000">✉  samwork182004@gmail.com</text></g>
 </svg>
